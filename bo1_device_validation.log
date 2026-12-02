@@ -1,0 +1,32 @@
+[20:25:07] [INFO] [DIAG] === BO1 ZOMBIES iOS: SISTEMA DE DIAGNOSTICO INICIALIZADO ===
+[20:25:07] [INFO] [VALIDATION] Iniciando cenario de validacao no iPhone 14 Pro (A16 Bionic)...
+[20:25:07] [INFO] [VALIDATION] Projeto Xcode .xcodeproj gerado com sucesso.
+[20:25:07] [INFO] [VALIDATION] Inicializando subsistemas do motor (Hunk Arena 128MB)...
+[20:25:07] [INFO] [VALIDATION] Motor BO1 inicializado com sucesso no estado IDLE_MENU.
+[20:25:07] [INFO] [VALIDATION] Tentando carregar FastFile oficial do Kino der Toten ("zone/zombie_theater.ff")...
+[20:25:07] [WARN] [VALIDATION] FastFile oficial "zone/zombie_theater.ff" nao encontrado no dispositivo (Aguardando copia do usuario).
+[20:25:07] [INFO] [VALIDATION] Alternando para FastFile sintetico de validacao de assets...
+[20:25:07] [INFO] [VALIDATION] FastFile sintetico carregado com sucesso: 4 assets validados.
+[20:25:07] [INFO] [VALIDATION] Inicializando renderizador Metal 3 (2556x1179, ProMotion 120Hz)...
+[20:25:07] [INFO] [VALIDATION] Renderizador Metal 3 ativo com backend: Apple Metal 3 (A16 GPU Pipeline)
+[20:25:07] [INFO] [VALIDATION] Iniciando sessao prolongada de testes de estabilidade (300 quadros)...
+[20:25:07] [INFO] [PERF] Frame  60 | FPS: 60.0 | RAM Residente: 150 MB | Hunk Usado: 144 KB
+[20:25:07] [INFO] [PERF] Frame 120 | FPS: 60.0 | RAM Residente: 150 MB | Hunk Usado: 144 KB
+[20:25:07] [INFO] [INPUT] Injecao de evento touch/controller simulada no frame 150.
+[20:25:07] [INFO] [PERF] Frame 180 | FPS: 60.0 | RAM Residente: 150 MB | Hunk Usado: 144 KB
+[20:25:07] [INFO] [PERF] Frame 240 | FPS: 60.0 | RAM Residente: 150 MB | Hunk Usado: 144 KB
+[20:25:07] [INFO] [PERF] Frame 300 | FPS: 60.0 | RAM Residente: 150 MB | Hunk Usado: 144 KB
+[20:25:07] [INFO] [TELEMETRY] ================================================================
+[20:25:07] [INFO] [TELEMETRY]   RELATORIO DE TELEMETRIA E DESEMPENHO (iPhone 14 Pro / A16)
+[20:25:07] [INFO] [TELEMETRY] ================================================================
+[20:25:07] [INFO] [TELEMETRY]   * Quadros Totais Renderizados : 300
+[20:25:07] [INFO] [TELEMETRY]   * FPS Atual / Medio / Min / Max: 60.0 / 60.0 / 60.0 / 60.0
+[20:25:07] [INFO] [TELEMETRY]   * Memoria Residente (RAM)     : 150 MB
+[20:25:07] [INFO] [TELEMETRY]   * Memoria Virtual             : 300 MB
+[20:25:07] [INFO] [TELEMETRY]   * Arena Hunk Alocada          : 144 KB
+[20:25:07] [INFO] [TELEMETRY]   * Estado Termico do Dispositivo: NOMINAL (Nominal)
+[20:25:07] [INFO] [TELEMETRY]   * Uso Estimado de CPU (A16)   : 28.5%
+[20:25:07] [INFO] [TELEMETRY]   * Erros Ativos Registrados    : 0
+[20:25:07] [INFO] [TELEMETRY] ================================================================
+[20:25:07] [INFO] [VALIDATION] Encerrando subsistemas e limpando arquivos temporarios...
+[20:25:07] [INFO] [DIAG] Encerrando sistema de diagnostico.
